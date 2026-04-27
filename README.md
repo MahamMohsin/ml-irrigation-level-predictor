@@ -96,7 +96,3 @@ Label Encoding applied to categorical features:
 
 ## 🏅 Kaggle Performance
 - **Score:** 0.95575  
-
----
-
-# Run notebook
